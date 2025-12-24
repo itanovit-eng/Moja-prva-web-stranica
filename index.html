@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simple Responsive App</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <img src="assets/logo.svg" alt="Logo" class="logo">
+        <span>My App</span>
+      </a>
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="primaryNav">☰</button>
+      <button id="themeToggle" class="theme-toggle" aria-pressed="false" title="Toggle dark mode" aria-label="Toggle dark mode">🌙</button>
+      <nav id="primaryNav" class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Features</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Simple Responsive Web App</h1>
+        <p class="lead">A minimal, mobile-first example using plain HTML, CSS and JavaScript.</p>
+        <a href="#cards" class="btn">Explore</a>
+      </div>
+    </section>
+
+    <section id="cards" class="cards container">
+      <article class="card" tabindex="0">
+        <h3>Card One</h3>
+        <p>Responsive layout using Flexbox & Grid.</p>
+        <button class="card-action">Action</button>
+      </article>
+
+      <article class="card" tabindex="0">
+        <h3>Card Two</h3>
+        <p>Accessible markup and keyboard focus.</p>
+        <button class="card-action">Action</button>
+      </article>
+
+      <article class="card" tabindex="0">
+        <h3>Card Three</h3>
+        <p>Small JS for interactivity (nav toggle, card actions).</p>
+        <button class="card-action">Action</button>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© 2025 Simple Responsive App</small>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
